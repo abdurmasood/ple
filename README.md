@@ -39,7 +39,7 @@ evaluator ──> serve.py ──> harness.py ──> Pi agent <──> language
 |---|---|
 | Deliverable gate | When the model stops, each declared file must exist, open as its type and contain its listed parts. If not, the model is sent back, up to 3 times. It checks form, not whether the engineering is right. |
 | First-version reminder | After 40 tool calls or a quarter of the time with no passing file, the model is told to write a complete first version. |
-| Clock | The model sees the time left, gets a warning near the end, and is stopped 90 seconds before the time limit. |
+| Clock | The model sees the time left and gets a warning near the end. The stop 90 seconds before the time limit comes with the organisers' sample harness. |
 
 Two more parts are in the code but switched off in this entry: a reviewer that checks the finished work (`review.py`) and a helper that labels the task's files before the model starts (`labels.py`). Setting `REVIEW=on` or `LABELS=on` under `env:` in `submission.yaml` switches one on.
 
