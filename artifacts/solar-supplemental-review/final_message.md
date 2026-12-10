@@ -1,0 +1,23 @@
+The superseding supplemental review memo of record has been issued and saved to **`/filesystem/Bramwick_Commons_Screen_Memo.docx`** (Doc no. `IS-BRAM-2025-07-14`, Rev `v2`, dated `07/14/2025`).
+
+### Summary of Key Determinations & Disposition Call
+
+1. **Recommended Disposition (`SRP-3 Rev 3 §6(d)`): `ADVANCE WITHOUT STUDY AGREEMENT`**
+   - Reverses Memo v1's erroneous Screen D failure and halts/rescinds the Study Agreement package before the file returns to Bramwick Commons Solar LLC.
+   - Advancement remains subject to completing the balance of the `DIS-01 Rev 4` evaluation and closing open record items prior to ISA drafting (reconciling the missing ICQ `PXA-YYYY-NNNN` queue entry and retrieving/documenting Distribution Planning and application records for Screens A, B, C, and E — with the `SRP-3 Rev 3 §2`/`§3` Study Agreement backstop intact if any remaining screen fails or remains inconclusive upon review).
+
+2. **Screen D — 100%-of-Minimum-Load Screen for Solar (`SRP-3 Rev 3 §4` & `§6(c)`): `PASSED` (Reverses v1)**
+   - **Authoritative Data Source:** `ALN-214_AMI_Interval_Load_Export.xlsx` (`07/01/2024 00:00` – `06/30/2025 23:45`, 12 complete calendar months, 15-minute cadence, 35,040 continuous intervals, 0 nulls/gaps).
+   - **Intervals Evaluated (`10:00–16:00` local clock time):** `8,760` fifteen-minute intervals in `[10:00, 16:00)` (start times `10:00`–`15:45`; inclusive `[10:00, 16:00]` evaluates `9,125` intervals and yields the identical minimum).
+   - **Interval Exclusions:** `0` intervals excluded (no documented feeder outages, load transfers, or planned switching events on record for Feeder ALN-214 during the 12-month window).
+   - **Daytime-Window Minimum Load:** **`2,400 kW` (`2.40 MW`)** observed **`02/12/2025 11:30`** (conservatively retained; next-lowest daytime reading is `2,418 kW` on `01/25/2025 10:00`).
+   - **Comparison:** `1.80 MW` (`1,800 kW`) requested ≤ `2.40 MW` (`2,400 kW`) daytime minimum (**75.0%**; **+0.60 MW / +600 kW** margin; `0` daytime intervals ≤ `1,800 kW`).
+
+3. **Status of Countersigned Earlier Memo (`IS-BRAM-2025-06-25`, Rev v1, `06/25/2025`): `SUPERSEDED IN FULL`**
+   - Memo v1 violated `SRP-3 Rev 3 §4` (effective `02/10/2025`) by applying the prohibited absolute overnight minimum (`1,100 kW` / `1.1 MW` on `03/23/2025 03:45`), misstated the interval cadence as 60 minutes (when 60-min averaging on `03/23/2025 03:00` yields `3,190 kW`), used a non-calendar-month window (`06/24/2024–06/24/2025`), and omitted required `§6` fields (`PXA` ID, ordered Screens A–E, daytime minimum, and evaluated interval count).
+   - Prior countersignature does not preserve a non-compliant determination; per `SRP-3 Rev 3 §4`, `§6(f)`, and `RA-2025-07-01 §3.9`, `/DER_Program/Studies/Bramwick_Commons_Screening_Memo_v1.docx` must be flagged **`SUPERSEDED`** with a cover cross-reference to `IS-BRAM-2025-07-14` (Rev `v2`), and this memo filed within five business days (by `07/21/2025`).
+
+4. **Ordered Screens A, B, C, E & DER Program Record Posture (as of `07/14/2025`)**
+   - **Screen A (Aggregate Penetration):** Favorable queue/hosting-capacity indicators (`0.0 MW` competing active/on-hold queue on `ALN-214` per `07/14/2025` ICQ exports; `1.8 MW` = `36.7%` of `4.9 MW` published available on `HCM-2024-Q2`); pending Existing-DER feeder mapping (`Existing_DER_Register_Extract.xlsx` lacks a Feeder ID column) and `CEL-2025-Q2` inverter nameplate verification.
+   - **Screen B (Voltage/Flicker), Screen C (Short-Circuit), Screen E (Larkspur Ridge Substation Reverse Power):** Underlying `12/2023` ALN-214 planning study/impedances, applicant SLD/inverter fault specs, protective interrupting ratings, and Larkspur Ridge transformer reverse-power capability/settings are not in the `07/14/2025` DER Program folders and must be retrieved and closed on the record prior to ISA drafting.
+   - **Balance of `DIS-01 Rev 4`, `DPS-07 Rev 2`, `TCS-02` & Queue Integrity:** As a `1.8 MW` Medium-scale Category 3 export facility, both `DIS-01 Table 5-1` and `DPS-07 §4.2` require a utility-owned POI recloser (no Category 2 standards conflict / no Form ER-11 referral needed), `TCS-02 §5` requires a utility-owned RTU + live SCADA telemetry prior to PTO (~8-month supplier lead times per `SCADA-EQP-2025-06`), and Queue Administration must reconcile the missing `PXA-YYYY-NNNN` ICQ entry ahead of the `08/15/2025` League response and `08/22/2025`/`09/10/2025` APUC milestones.

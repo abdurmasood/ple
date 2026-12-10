@@ -1,0 +1,12 @@
+websockets==15.0.1
+# the deliverable gate reads PDFs (deliverables.py)
+pypdf==7.2.0
+# the agent's read_document tool (documents.py): PDF text, Excel and old Excel
+pypdfium2==5.15.2
+openpyxl==3.1.5
+xlrd==2.0.2
+# the agent's view tool (views.py): crops and zooms pictures
+pillow==13.0.0
+# the agent's inspect_cad tool (cad.py): DXF drawings and IFC models
+ezdxf==1.4.5
+ifcopenshell==0.9.0.post1

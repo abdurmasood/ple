@@ -1,0 +1,17 @@
+The roof deck design deliverable for **DC-2 Helena Data Centre — Building A** has been completed and packaged to:
+
+`/filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip`
+
+### Contents of `output/submission.zip`
+1. **`deck_design.xlsx`** — Complete design workbook with exact required sheets (`Zones`, `DesignBasis`, `Drifts`, `CalcSummary`, `Diaphragm`, `BOM`):
+   - **Governing basis**: Risk Category III (`Is = 1.10`, `Ie = 1.25`, `R = 3.25`, `SDS = 0.44`), site-specific `pg = 63 psf` (`SNOW-2026-014 Rev 0`), `pf = 43.66 psf`, `gamma = 22.19 pcf`, unreduced `Lr = 20 psf` (`EOR-DC-RD-01 Rev 2` / `UFC 3-301-01 Table E-1`), `qh = 29.93 psf`, `a = 12.8 ft`, `W_SEISMIC = 26.73 psf` (18.0 psf dead + 20% of `pf`), `Fpx = 195.43 kip`, `WIND_X = 118.0 kip`, `WIND_Y = 152.0 kip`, and **`semi-rigid`** diaphragm classification.
+   - **Drifts**: `MEP-PH-1` face `W` (`104.28 psf`, `60.0` to `41.20 ft`), `SCR-N` face `S` (`89.46 psf`, `163.67` to `147.54 ft`), `PARAPET` face `N` (`34.01 psf`, `179.33` to `167.07 ft`), `RTU-1` face `E` (`98.17 psf`, `36.0` to `53.70 ft`).
+   - **Optimized zoning (2 gages, 3 attachment patterns, 3 zones, 14 rectangles on 6 ft × 6 ft module, 42,192 sf net of `RO-1`, `RO-2`, and `RO-3` voided cells)**:
+     - **`Z1`** (`18 ga, 36/9, SCREW-10, ns = 5`, `8,640 sf`, 2 rectangles): East high-shear/SCR-E strip and West corner strip (`S04` governing: `160.94 / 177.0 psf`, `S08` shear `1,005.5 / 1,225.7 plf`, `S09` uplift `101.2 / 126.05 psf`).
+     - **`Z2`** (`22 ga, 36/9, BP, ns = 4`, `15,768 sf`, 4 rectangles): South perimeter, North perimeter, `MEP-PH-1` core, and West interior (`S04` governing: `103.51 / 106.0 psf`, `S07` shear `478.6 / 521.5 plf`, `S09` uplift `74.2 / 79.99 psf`); lower `G' = 17.6 kip/in` along the south wall limits `S10` amplified collector forces below the `58.0 kip` splice capacity.
+     - **`Z3`** (`18 ga, 36/7, SCREW-10, ns = 3`, `17,784 sf`, 8 rectangles): Heavy snow-drift bands and opening surrounds (`S02` governing: `160.94 / 177.0 psf`, `S07` shear `632.3 / 742.7 plf`, `S09` uplift `74.2 / 99.44 psf`).
+   - **Lateral FEA summary (`S05`, `S06`, `S07`, `S08`, `S10`)**: Max in-plane deflection `1.367 in <= 1.60 in` (`S08`), max chord force `30.76 kip <= 38.0 kip` (`S08`), max amplified collector force `56.39 kip <= 58.0 kip` (`S10`), all `semi-rigid`, regularisation spring share `< 0.04%`.
+   - **Total installed cost (`CP-RD-2026`)**: **$218,128.36** (`18 ga`: `26,424 sf`, `22 ga`: `15,768 sf`, `19,120` support fasteners, `8,868` sidelap connectors, plus indirects; 16 ga excluded for 14-week lead time > 9 weeks).
+2. **`roof_deck_plan.dxf`** — Project grid coordinates in feet with 14 closed zone `LWPOLYLINE` rectangles on `S-DECK-ZONE`, `TEXT` zone labels (`Z1`, `Z2`, `Z3`) placed inside each zone on `S-DECK-TEXT`, joists/girders/perimeter/braced frames on `S-FRAMING`, and framed openings `RO-1`, `RO-2`, `RO-3` on `S-OPENING`.
+3. **`constraint_register.xlsx`** — Sheet `Register` with 110 verified rows citing exclusively current governing documents, clauses, and literal clause values across all governing project documents and published standards.
+4. **`design_basis.md`** — Engineering narrative documenting governing-document resolution, gravity/snow/uplift/seismic load bases, in-plane FEA modeling and semi-rigid classification, stiffness–collector trade-off, zoning rationale, and cost summary.

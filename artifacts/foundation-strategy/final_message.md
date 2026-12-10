@@ -1,0 +1,16 @@
+The Phase 1 foundation strategy deliverable for the Cattail Run Data Campus (`AV-CR-2604`) has been built, independently verified, and written to:
+
+**`/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip`** (42.9 KB)
+
+### Archive Contents (6 files at archive root)
+1. **`foundation_geometry.json`** — Revit parameter file conforming to `AV-CR-2604_BIM_parameter_standard.md` (Rev. 2) for all 6 pads (`CR-P1`…`CR-P6`) and all 36 foundations (`F1`…`F5`, `W1`), dimensioned on the 3-in grid with zero `null` values, Brinch Hansen (UFC 3-220-20 Eq. 5-14/5-15 & Fig. 5-6) net allowable bearing pressures, RFI-019 layered elastic / FHWA GEC 13 two-layer settlements, shear-wall stability metrics (`sliding_fs`, `eccentricity_in`, `uplift_fs`), and exposure-governed concrete mixes.
+2. **`ground_improvement_plan.json`** — Campus aggregate-pier programme (`ns = 10.0`, 30-in piers, 2 rigs mobilised at $80,000, `RIG-1: ["CR-P1", "CR-P2"]`, `RIG-2: ["CR-P4", "CR-P6"]`, 1 production modulus test per improved pad, pad-specific stiffness moduli `kg`, max treatment depths 8–9 ft, total pier LF).
+3. **`foundation_schedule.xlsx`** — Populated on `AV-CR-2604_foundation_schedule_TEMPLATE.xlsx` for all 36 foundations, matching `foundation_geometry.json` identically.
+4. **`foundation_feasibility_matrix.md`** — Pad-by-pad and unit-by-unit engineering feasibility and cost comparison matrix showing demands, 3-method bearing checks (Hansen, Meyerhof, Vesic), settlements, adjacent-unit angular distortions (`<= 1/500`), shear-wall stability checks, governing constraints, and both spread-only and improved costs.
+5. **`constraint_register.xlsx`** — Populated on `constraint_register_template.xlsx` (77 rows, within the 96-row scoring limit) registering all 22 HARD and 10 SOFT requirement families with exact data-room documents and clauses/tables/equations, plus explicit `SET ASIDE` resolutions for cancelled, superseded, and non-applicable documents.
+6. **`design_basis.md`** — Opens with the required fenced `json` block (`frost`: 1981–2010 NCEI 100-yr AFI = 556 °F-days → 42-in frost depth vs superseded 1951–1980 416 °F-days; pad decisions/costs; campus rig totals; rejected criteria) followed by the complete narrative covering governing vs set-aside criteria, bearing/settlement/FS methodology, tolerable movements, RAP design authorities, document conflict resolutions, and campus optimisation rationale.
+
+### Key Programme Results
+- **Frost depth**: **42 in** (NOAA NCEI 1981–2010 `USC00444909` Lincoln, VA: 100-yr AFI = **556 °F-days** > 500 per Loudoun County AHJ Letter `LC-BD-26-0774` Amendment 3).
+- **Selected strategy**: **4 improved pads** (`CR-P1`, `CR-P2`, `CR-P4`, `CR-P6`) served by **2 mobilised rigs** ($80,000; 2 pads/rig) + **2 spread-only pads** (`CR-P3`, `CR-P5`). All six pads bear at `45–48 in` (`<= 4.0 ft`, avoiding both 1.5H:1V open-cut side slopes and construction dewatering).
+- **Campus total cost**: **$445,219.76** ($365,219.76 direct construction incl. 4 production modulus tests + $80,000.00 rig mobilisation), saving **$343,315.03 (43.5%)** relative to the all-spread baseline ($788,534.79).

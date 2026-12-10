@@ -1,0 +1,15 @@
+The complete construction method package for the three-lift reinforced concrete frame extension over the occupied ground floor has been produced, independently verified against all 30 constraint families, and packaged into `/filesystem/field_eng__constructability_4d__blind/output/submission.zip`.
+
+### Deliverables Written
+All six required files are in `/filesystem/field_eng__constructability_4d__blind/output/` and archived in `/filesystem/field_eng__constructability_4d__blind/output/submission.zip`:
+- `construction_sequence.csv` — All **294 activities** across all **42 zone-lifts** (`L2`–`L4`, `Z-A-N`–`Z-G-S`), keeping issued `activity_id`, `duration_days`, `crane_hours`, and `predecessors` from `programme/activity_list.csv` (not superseded Rev A), with `workspace_volume_cf` and day-0-indexed `start_day`/`finish_day`.
+- `temporary_works.json` — Complete shoring, reshoring, scaffold, bracing, and crane design for all 42 zone-lifts with qualified designer and drawing reference.
+- `stability_check.csv` — Lateral stability verification for all 42 zone-lifts (`31` `adjacent_diaphragm` with ≥1-day margin after early-strike age, `11` `temporary_bracing` using `XB-1`, all `pass`).
+- `occupancy_report.csv` — Zone-lift occupancy, shoring intervals, total crane hours, and laydown units matching `construction_sequence.csv` exactly.
+- `constraint_register.csv` — **106 verified requirements** citing only in-force documents (`TWP-09` Rev C, `29 CFR 1926.450`, `1926.451`, `1926.703`, `1926.250`, `1926.34`, `1926.1408`) covering all 31 `TWP-09_parameters.csv` thresholds and zero superseded or out-of-scope citations.
+- `method_note.md` — 1,802-word engineering method note covering governing-document hierarchy, early-strike + reshoring methodology, zone-by-zone governing constraints, safety/resource margins, and the LivingBIM CC BY 4.0 attribution.
+
+### Key Verification Summary
+- **Programme Span:** Day **0** to Day **197** (53 days ahead of the Day 250 TWP-09 Rev C contract deadline; mean zone-lift completion day **93.4**, total 42-zone-lift price **39,289.0** units).
+- **Daily Resource Peaks:** Crane **9.68 / 10.00 hr**, gangs **7 / 8**, shoring + reshoring yard stock **3,591.6 sf** standard / **3,599.4 sf** strike-day overlap (cap **3,600.0 sf**), scaffold yard stock **109.86 ft** face / **119.00 ft** modular run (cap **120.0 ft**), laydown **16 / 16 units**, stair-core zones shored simultaneously **1 / 1**.
+- **Temporary Works Highlights:** `SP-16` shoring at **4.0 ft** (unoccupied pump zones, 5,961.6 lb/post) and **3.5 ft** (L2 occupied protective-deck bands A–C at 4,748.1 lb/post; crane-bucket bands E–G at 4,870.6 lb/post); early-strike (`7 d` `M40-PUMP` / `4 d` `M50-HE`) with `RS-16` reshoring at **8 ft** centres until Day 28; `SF-3` (3 planks/bay, light/medium) and `SF-5` (6 planks/bay, heavy) with 4:1 horizontal-member ties, rest platforms on L3/L4 (>35 ft), 42 in guardrails, 12 in front-edge gap, and mudsills (peak bearing ≤1,541 psf vs 2,000 psf limit); single tower crane at **`CP-C`** under **Option 3** (`10.0 ft` Table A clearance, `135.0 ft` demarcated radius).

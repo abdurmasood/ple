@@ -1,0 +1,12 @@
+Delivered `/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip` containing all five required files:
+
+- **`takeoff.csv`** — 15 active device type marks totalling **242 devices** (`R1: 51`, `R2: 8`, `R3: 8`, `R4: 6`, `R5: 32`, `R6: 4`, `R7: 6`, `J1: 38`, `P1: 7`, `F1: 12`, `F2: 4`, `F3: 3`, `F4: 6`, `F5: 30`, `D1: 27`). Unused legend entries `R8` and `F6` (0 instances) and the two unresolved non-legend symbols carry no rows.
+- **`locations.csv`** — exact per-`(sheet, type_mark, grid_bay, condition)` location matrix across `E-201`–`E-204`, `E-211`, and `E-231`–`E-233`, reconciling 100% with `takeoff.csv` and `bom.csv`, including:
+  - Active-side-only match-line counting across `E-201`–`E-204` (`C1`/`E-05`) and enlarged plans `E-231`–`E-233` (`C7`/`E-08`) with zero cross-sheet duplicates.
+  - Addendum No. 02 (`2026-08-07`, postdating Rev 2 `2026-07-27`): deleted 4 clouded `R1` duplex receptacles in `E-201` Grid Bay `A1` and added 2 `R2` quadraplex receptacles at the 1st and 2nd southernmost deleted positions (`DRY-MASONRY`).
+  - Keyed notes `<1>` (`8 F1`, North/South `P2` walls -> `DRY-MASONRY`), `<2>` (`28 R5`, 4 perimeter + 24 in-row CRAHs per Rev 2 plans -> `DRY-STUD`), `<3>` (`6 R7`, `PDU-01`–`PDU-06` -> `ACCESS-FLOOR`), and `<4>` (`4 F1` at egress doors `D-01`/`D-02` in `P3` -> `RATED-2HR` and `D-04`/`D-05` in `W-W`/`W-E` -> `DRY-STUD`; non-egress `D-03` excluded).
+- **`bom.csv`** — 83 attribution rows (matching every `(type_mark, condition)` pair in `locations.csv` with spec-permitted least-cost catalogue assemblies priced at each item's total required-quantity band) and 17 `(PURCHASE)`/`(STOCK)` rows reflecting 5% Owner spare stock rounded up to whole cartons.
+  - **Basket Total (sum of attribution rows):** **`$17,933.05`**
+  - **Total Purchase Value (informative, sum of `(PURCHASE)` rows):** `$21,116.30`
+- **`register.csv`** — all 23 criteria clauses (`E-01` through `E-22`, including `E-04b`) mapped to governing documents, clauses, values, and compliance methods.
+- **`basis.md`** — full basis of estimate covering conventions `C1`–`C9`, governing issue (`ADD-02`), per-sheet counts, the two unresolved square-with-diamond symbols (`E-232` Detail 9 Bay `A4` and `E-233` Detail 13 Bay `C4`), condition derivation, per-pair assemblies and spec clauses, missing while-in-use hood disclosure, 300 mm back-to-back box separation, `E-002` mounting heights, spare-stock/carton rounding table, and basket total.
